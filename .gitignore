@@ -1,0 +1,37 @@
+# Maxfiy
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+
+# Bog'liqliklar
+node_modules/
+.pnpm-store/
+__pycache__/
+.venv/
+venv/
+
+# Build
+dist/
+build/
+.next/
+out/
+*.tsbuildinfo
+
+# Claude
+.claude/settings.local.json
+.claude/.session-start
+.claude/logs/
+
+# Tizim
+.DS_Store
+Thumbs.db
+
+# Log va vaqtinchalik
+*.log
+logs/
+tmp/
+.cache/
+coverage/

@@ -1,0 +1,18 @@
+Cybersecurity — Claude Code Skill
+
+This project includes skill content originally authored as part of:
+
+  Vibeship Spawner Skills
+  Copyright (c) Vibeship (vibeforge1111)
+  https://github.com/vibeforge1111/vibeship-spawner-skills
+
+The original skills were defined in YAML. They were converted to Markdown
+(SKILL.md format) by:
+
+  omer-metin/skills-for-antigravity
+  https://github.com/omer-metin/skills-for-antigravity
+
+`SKILL.md` and the files under `references/` in this repository are derived
+from that conversion, unmodified except where noted in CHANGELOG.md.
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
