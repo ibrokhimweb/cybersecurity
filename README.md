@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="docs/images/hero.jpg" alt="Cybersecurity — Claude Code Skill" width="640"/>
+
 # 🛡️ Cybersecurity — Claude Code Skill
 
 **Turn Claude into a security engineer.** Vulnerability review, secure-by-default code generation, and OWASP-grade guardrails — triggered automatically, zero setup.
