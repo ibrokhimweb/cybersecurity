@@ -11,7 +11,7 @@ Qo'lda ham yozish mumkin, lekin format saqlanadi.
 
 ## Keyingi qadam
 
-`git push -u origin main` — foydalanuvchi tasdig'idan keyin (avval GitHub'dagi `cybersecurity` repo bo'sh yoki mos ekanini tekshirish kerak, chunki `git init` yangi tarix boshlaydi).
+Loyiha push qilindi va GitHub'da tayyor. Keyingi skill uchun D-002/D-003 naqshini takrorlash mumkin.
 
 ## Ustida ishlanyapti
 
@@ -23,8 +23,8 @@ Qo'lda ham yozish mumkin, lekin format saqlanadi.
 - Manba skill (`SKILL.md` + `references/`) GitHub'dan (`omer-metin/skills-for-antigravity`) topildi, yuklandi, tekshirildi
 - `LICENSE` (Apache 2.0) va `NOTICE` (atribut) yozildi
 - `git init` + birinchi commit (`init project skeleton`) qilindi
-- Remote qo'shildi: `https://github.com/ibrokhimweb/cybersecurity.git` (push hali qilinmagan)
 - Core registry'ga qo'shildi: `registry/skills/cybersecurity.md` + `registry/INDEX.md`
+- Remote qo'shildi va push qilindi: `https://github.com/ibrokhimweb/cybersecurity.git`. GitHub reponi yaratishda avtomatik qo'shilgan `README.md`/`LICENSE` (GitHub shabloni) bilan `--allow-unrelated-histories` orqali birlashtirildi, bizning to'liqroq versiyalarimiz saqlandi (D-007)
 
 ## Bloklangan
 

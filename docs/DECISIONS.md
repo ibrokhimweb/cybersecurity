@@ -125,3 +125,20 @@ Bu faylni asosan AI agentlar o'qiydi: yangi qaror qabul qilishdan oldin mavjud q
 **Sabab:** Bu loyiha kod emas, balki Claude Code skill-kontenti. Kod-yo'naltirilgan standart skelet elementlari qo'llanilmaydi.
 
 **Ta'siri:** Qolgan skelet: `CLAUDE.md`, `README.md`, `.gitignore`, `.env.example` (bo'sh, kalitsiz), `docs/{PURPOSE,ARCHITECTURE,DECISIONS,STATUS}.md`, `CHANGELOG.md`, `.claude/{settings.json,statusline.sh,rules/,commands/{decide,wrap}.md,hooks/{session-start,pre-bash-guard,session-stop-sync,core-protect}.sh,skills/(bo'sh)}`, repo ildizida `SKILL.md` + `references/` + `LICENSE` + `NOTICE`.
+
+---
+
+## D-007 — GitHub'ning avtomatik `README.md`/`LICENSE` bilan birlashtirish
+
+| | |
+|---|---|
+| Sana | 2026-08-30 |
+| Holat | active |
+| Ishonch | aniq |
+| Teg | infra |
+
+**Qaror:** `git push` paytida remote'da GitHub reponi yaratishda avtomatik qo'shilgan `README.md` (repo tavsifi) va `LICENSE` (GitHub'ning standart Apache 2.0 shabloni) borligi aniqlandi. Ikkalasi ham bizning versiyalarimizga zid emas edi (bir xil litsenziya, bir xil loyiha tavsifi) — `git merge origin/main --allow-unrelated-histories -X ours` bilan birlashtirildi, bizning to'liqroq versiyalarimiz saqlandi.
+
+**Sabab:** Force push bilan remote tarixini yo'q qilish o'rniga oddiy merge — hech narsa yo'qolmaydi, ikkala tomon tarixi saqlanadi.
+
+**Ta'siri:** Keyingi skill loyihalarida GitHub repo yaratishda "Add README" / "Choose a license" avtomatik variantlari **belgilanmasligi** tavsiya etiladi — bu qadamni qayta-qayta bajarish shart emas.
