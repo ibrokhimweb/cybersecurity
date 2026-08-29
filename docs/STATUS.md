@@ -11,16 +11,20 @@ Qo'lda ham yozish mumkin, lekin format saqlanadi.
 
 ## Keyingi qadam
 
-Manba fayllarni (`SKILL.md`, `references/*.md`) skretchpad'dan repo ildiziga ko'chirish, `LICENSE` + `NOTICE` yozish, git init + commit, remote qo'shish, so'ngra push (foydalanuvchi tasdig'i bilan).
+`git push -u origin main` — foydalanuvchi tasdig'idan keyin (avval GitHub'dagi `cybersecurity` repo bo'sh yoki mos ekanini tekshirish kerak, chunki `git init` yangi tarix boshlaydi).
 
 ## Ustida ishlanyapti
 
-Loyiha skeleti va manba kontentini birlashtirish — hali git init qilinmagan.
+—
 
 ## Tugagan
 
 - Loyiha skeleti qurildi (2026-08-30)
 - Manba skill (`SKILL.md` + `references/`) GitHub'dan (`omer-metin/skills-for-antigravity`) topildi, yuklandi, tekshirildi
+- `LICENSE` (Apache 2.0) va `NOTICE` (atribut) yozildi
+- `git init` + birinchi commit (`init project skeleton`) qilindi
+- Remote qo'shildi: `https://github.com/ibrokhimweb/cybersecurity.git` (push hali qilinmagan)
+- Core registry'ga qo'shildi: `registry/skills/cybersecurity.md` + `registry/INDEX.md`
 
 ## Bloklangan
 
