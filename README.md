@@ -1,38 +1,85 @@
-# Cybersecurity — Claude Code Skill
+<div align="center">
 
-A Claude Code skill that reviews projects for security vulnerabilities and enforces secure coding practices while code is being written.
+# 🛡️ Cybersecurity — Claude Code Skill
 
-## What this is
+**Turn Claude into a security engineer.** Vulnerability review, secure-by-default code generation, and OWASP-grade guardrails — triggered automatically, zero setup.
 
-This skill turns Claude into a security-minded engineer: when triggered by keywords like `security`, `authentication`, `authorization`, `encryption`, `OWASP`, `XSS`, `SQL injection`, `CSRF`, `secrets`, `password`, `JWT`, `OAuth`, it consults its reference files before writing or reviewing code.
+[![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
+[![Stars](https://img.shields.io/github/stars/ibrokhimweb/cybersecurity?style=social)](https://github.com/ibrokhimweb/cybersecurity)
+[![Claude Code Skill](https://img.shields.io/badge/Claude%20Code-Skill-5A32FB?logo=anthropic&logoColor=white)](https://github.com/ibrokhimweb/cybersecurity)
+[![Format](https://img.shields.io/badge/format-SKILL.md-black)](SKILL.md)
 
-- **`SKILL.md`** — entry point. Defines the security-engineer identity and points to the right reference file depending on the task (creation, diagnosis, or review).
-- **`references/patterns.md`** — secure patterns to follow (defense in depth, least privilege, input validation, secrets management, session security) and anti-patterns to avoid, each with code examples.
-- **`references/sharp_edges.md`** — critical vulnerability classes (SQL injection, XSS, hardcoded secrets, CSRF, weak crypto, broken sessions, IDOR, and more), each with cause, fix, symptoms, and a detection regex.
-- **`references/validations.md`** — machine-checkable regex rules with severity and fix action, for automated or manual scanning.
+</div>
 
-## Install
+> Security knowledge scattered across blog posts and half-remembered OWASP talks doesn't scale. This skill packages it into three reference files Claude actually reads before it writes or reviews a line of code — the same 11 vulnerability classes that show up in breach reports, every time.
 
-**Global** (available in every Claude Code session):
+<br/>
+
+## 🧠 What it does
+
+Drop this skill into any Claude Code session and it triggers automatically on: `security` · `authentication` · `authorization` · `encryption` · `OWASP` · `vulnerability` · `XSS` · `SQL injection` · `CSRF` · `secrets` · `password` · `JWT` · `OAuth` · `permissions` · `audit` · `compliance`.
+
+Once triggered, Claude adopts a security-engineer identity built on 7 core principles — defense in depth, fail secure, least privilege, zero trust, assume breach — and grounds every answer in the reference files below instead of general knowledge.
+
+| Task | Claude consults |
+|---|---|
+| **Writing new code** | [`references/patterns.md`](references/patterns.md) — secure patterns + anti-patterns, each with a code example |
+| **Diagnosing a report or bug** | [`references/sharp_edges.md`](references/sharp_edges.md) — 11 critical vulnerability classes: cause, fix, symptoms, detection regex |
+| **Reviewing existing code** | [`references/validations.md`](references/validations.md) — 13 machine-checkable regex rules with severity + fix action |
+
+<br/>
+
+## 📦 Install
+
+**Global** — available in every Claude Code session on this machine:
 
 ```bash
 git clone https://github.com/ibrokhimweb/cybersecurity.git ~/.claude/skills/cybersecurity
 ```
 
-**Project-specific** (only this project):
+**Project-only** — scoped to one repo:
 
 ```bash
 git clone https://github.com/ibrokhimweb/cybersecurity.git .claude/skills/cybersecurity
 ```
 
-Claude Code loads `SKILL.md` automatically once it's under a recognized `skills/` directory and triggers on the keywords in its `description`.
+That's it — no config, no API keys, no dependencies. Claude Code reads `SKILL.md`'s frontmatter and takes it from there.
 
-## Origin & license
+<br/>
 
-The skill content originates from [Vibeship Spawner Skills](https://github.com/vibeforge1111/vibeship-spawner-skills) (originally YAML), converted to Markdown by [omer-metin/skills-for-antigravity](https://github.com/omer-metin/skills-for-antigravity). See [NOTICE](NOTICE) for full attribution.
+## 🔍 Vulnerability coverage
+
+`references/sharp_edges.md` and `references/validations.md` cover:
+
+`SQL Injection` · `XSS` · `Hardcoded Secrets` · `CSRF` · `Missing Authentication` · `Missing Authorization (IDOR/BOLA)` · `Insecure Password Storage` · `Broken Sessions` · `Weak Cryptography` · `Exposed Error Details` · `Unvalidated Redirects`
+
+Each entry ships with a detection regex — usable as a manual review checklist or wired into a linter/pre-commit hook.
+
+<br/>
+
+## 🗂️ What's inside
+
+```
+cybersecurity/
+├── SKILL.md                     ← entry point: identity + trigger description
+└── references/
+    ├── patterns.md              ← 6 secure patterns + 6 anti-patterns
+    ├── sharp_edges.md           ← 11 vulnerability classes, deep-dive
+    └── validations.md           ← 13 regex rules, severity + fix action
+```
+
+<br/>
+
+## 📜 Origin & License
+
+Content originates from [Vibeship Spawner Skills](https://github.com/vibeforge1111/vibeship-spawner-skills) (originally YAML), converted to Markdown by [omer-metin/skills-for-antigravity](https://github.com/omer-metin/skills-for-antigravity). Full attribution in [NOTICE](NOTICE).
 
 Licensed under [Apache License 2.0](LICENSE).
 
-## Project management (Core)
+<br/>
 
-This repo is also managed as a project under [ibrokhimweb's Core system](https://github.com/ibrokhimweb) — see `docs/` for purpose, architecture, and decision history, and `CLAUDE.md` for how Claude Code should work in this repo.
+<div align="center">
+
+<sub>Managed as a Core project — see <code>docs/</code> for purpose, architecture, and full decision history, and <code>CLAUDE.md</code> for how Claude Code should work in this repo.</sub>
+
+</div>

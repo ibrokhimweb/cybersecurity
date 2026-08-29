@@ -9,6 +9,9 @@ Format: [Keep a Changelog](https://keepachangelog.com/), versiyalash: [Semantik]
 - `SKILL.md` + `references/{patterns,sharp_edges,validations}.md` — manbadan (Vibeship Spawner Skills, `omer-metin/skills-for-antigravity` orqali) klonlandi (2026-08-30)
 
 ### O'zgardi
+- `README.md` professional dizaynga o'tkazildi — markazlashgan sarlavha, shields.io badge qatori, jadval bilan zaiflik qamrovi (`diegosouzapw/OmniRoute` uslubidan ilhomlanib, hajm mos ravishda kichraytirilgan) (2026-08-30)
+
+### O'zgardi
 —
 
 ### Tuzatildi
